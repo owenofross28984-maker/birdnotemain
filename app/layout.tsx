@@ -7,7 +7,7 @@ const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: 'BirdNote - Capture Your Thoughts Instantly',
-  description: 'The fastest way to capture notes with a single keystroke. Built for speed, designed for you.',
+  description: 'The fastest way to capture notes with a single keystroke. Built for speed, designed for you.'.replace(/'/g, '&apos;'),
   icons: {
     icon: '/favicon.ico',
     apple: '/favicon.ico',
