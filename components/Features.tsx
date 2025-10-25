@@ -112,7 +112,7 @@ export default function Features() {
           <h2 className="text-5xl md:text-6xl font-bold mb-6">
             <span className="gradient-text">Everything you need</span>
             <br />
-            <span className="text-white">Nothing you don't</span>
+            <span className="text-white">Nothing you don&apos;t</span>
           </h2>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto">
             BirdNote is designed for one thing: capturing your thoughts faster than you can forget them.
